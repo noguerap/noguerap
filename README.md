@@ -4,8 +4,6 @@
 
 **Production Engineer** with **20 years** turning complex programs into predictable results across consulting, finance, banking, retail, telecom and technology — where **strategy, people, processes, data, automation and AI** meet. 🚀
 
-> 💡 I don't write production code for a living — I lead the squads, PMOs and operations that do. My repos are learning labs, experiments and tools.
-
 ---
 
 ## 🎯 What I do
