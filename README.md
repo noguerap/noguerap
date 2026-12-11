@@ -17,15 +17,13 @@
 
 ## 🎓 Education
 
-| | |
-|---|---|
-| 🎓 **Doctorate/PhD (in progress)** | Project Management 🇺🇸 🇲🇽 |
-| 📚 **Master's in BA** | Strategic People Management |
-| 📊 **Master's in BA** | Business Intelligence |
-| 💼 **Master's in Science** | Economics & Finance |
-| 🧠 **Executive Program** | Chief Digital Officer |
-| 🏢 **Executive MBA** | Business Administration & Management |
-| ⚙️ **B.Eng.** | Production / Industrial Engineering |
+- 🎓 **Doctorate/PhD (in progress)** — Project Management 🇺🇸 🇲🇽
+- 📚 **Master's in BA** — Strategic People Management
+- 📊 **Master's in BA** — Business Intelligence
+- 💼 **Master's in Science** — Economics & Finance
+- 🧠 **Executive Program** — Chief Digital Officer
+- 🏢 **Executive MBA** — Business Administration & Management
+- ⚙️ **B.Eng.** — Production / Industrial Engineering
 
 ## 📜 Certifications
 
