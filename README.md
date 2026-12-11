@@ -57,9 +57,7 @@
 
 ---
 
-## 📫 Let's talk
-
-📧 **paolonoguera@gmail.com** — always happy to chat about delivery, agile, automation, AI… or my French Bulldogs. 🐾
+📫 **[Let's talk](mailto:paolonoguera@gmail.com)** — always happy to chat about delivery, agile, automation, AI… or my French Bulldogs. 🐾
 
 ---
 
