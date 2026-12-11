@@ -1,37 +1,37 @@
 # Paolo Noguera <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-en.svg" alt="English" height="28"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-pt.svg" alt="Português" height="28"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-es.svg" alt="Español" height="28">
 
-### 🧭 Technology & Delivery Leader — *not a developer, the one who helps developers ship*
+### Technology & Delivery Leader — *not a developer, the one who helps developers ship*
 
-**Production Engineer** with **20 years** turning complex programs into predictable results across consulting, finance, banking, retail, telecom and technology — where **strategy, people, processes, data, automation and AI** meet. 🚀
+**Production Engineer** with **20 years** turning complex programs into predictable results across consulting, finance, banking, retail, telecom and technology — where **strategy, people, processes, data, automation and AI** meet.
 
 ---
 
-## 🎯 What I do
+## What I do
 
-- 🧑‍✈️ **Delivery leadership** — squads and PMOs on e-commerce, core banking and integration programs
-- 🔄 **Agile at scale** — Scrum, Kanban, OKRs, flow metrics and executive dashboards
-- ⚙️ **Automation & AI** — Discovery, Process Mining and RPA/AI squads, from PoC to MVP
-- 🖥️ **IT Operations** — Data, Cloud, ITSM and RPA teams of 45+ people
-- 📉 **Lean Six Sigma** — process redesign delivering **~R$ 20M/year** in savings
-- 🤝 **Stakeholders** — business, tech and partners across LATAM, USA, Canada, China and India 🌎
+- **Delivery leadership** — squads and PMOs on e-commerce, core banking and integration programs
+- **Agile at scale** — Scrum, Kanban, OKRs, flow metrics and executive dashboards
+- **Automation & AI** — Discovery, Process Mining and RPA/AI squads, from PoC to MVP
+- **IT Operations** — Data, Cloud, ITSM and RPA teams of 45+ people
+- **Lean Six Sigma** — process redesign delivering **~R$ 20M/year** in savings
+- **Stakeholders** — business, tech and partners across LATAM, USA, Canada, China and India
 
-## 🎓 Education
+## Education
 
-- 🎓 **Doctorate/PhD (in progress)** — Project Management 🇺🇸 🇲🇽
-- 📚 **Master's in BA** — Strategic People Management
-- 📊 **Master's in BA** — Business Intelligence
-- 💼 **Master's in Science** — Economics & Finance
-- 🧠 **Executive Program** — Chief Digital Officer
-- 🏢 **Executive MBA** — Business Administration & Management
-- ⚙️ **B.Eng.** — Production / Industrial Engineering
+- **Doctorate/PhD (in progress)** — Project Management <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-us.svg" alt="US" height="14"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-mx.svg" alt="MX" height="14">
+- **Master's in BA** — Strategic People Management
+- **Master's in BA** — Business Intelligence
+- **Master's in Science** — Economics & Finance
+- **Executive Program** — Chief Digital Officer
+- **Executive MBA** — Business Administration & Management
+- **B.Eng.** — Production / Industrial Engineering
 
-## 📜 Certifications
+## Certifications
 
 `Microsoft AI-901` · `ChatGPT Consultative Solutions Practitioner` · `CAPM (PMI)` · `Scrum` · `Lean Six Sigma Black Belt` · `Data Virtualization Architect & Developer (Denodo)` · `Core Designer / AI Developer (Dataiku)` · `Digital Product Manager` · `Data Engineer` · `Data Manager` · `GDPR / LGPD`
 
 ---
 
-## 🧰 Toolbox
+## Toolbox
 
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat&logo=confluence&logoColor=white)
@@ -57,8 +57,8 @@
 
 ---
 
-📫 **[Let's talk](mailto:paolonoguera@gmail.com)** — always happy to chat about delivery, agile, automation, AI… or my French Bulldogs. 🐾
+**[Let's talk](mailto:paolonoguera@gmail.com)** — always happy to chat about delivery, agile, automation, AI… or my French Bulldogs.
 
 ---
 
-<p align="center"><i>"Great teams ship. My job is to clear the road." 🛣️</i></p>
+<p align="center"><i>"Great teams ship. My job is to clear the road."</i></p>
