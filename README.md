@@ -1,4 +1,4 @@
-# Hi, I'm Paolo 🇬🇧 🇧🇷 🇪🇸
+# Hi, I'm Paolo <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-en.svg" alt="English" height="28"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-pt.svg" alt="Português" height="28"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-es.svg" alt="Español" height="28">
 
 ### 🧭 Technology & Delivery Leader — *not a developer, the one who helps developers ship*
 
