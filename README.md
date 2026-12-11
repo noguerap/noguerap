@@ -1,4 +1,4 @@
-# Hi, I'm Paolo 👋
+# Hi, I'm Paolo 🇬🇧 🇧🇷 🇪🇸
 
 ### 🧭 Technology & Delivery Leader — *not a developer, the one who helps developers ship*
 
@@ -56,10 +56,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 ---
-
-## 🌍 Languages
-
-🇧🇷 Portuguese · 🇺🇸 English · 🇪🇸 Spanish
 
 ## 📫 Let's talk
 
