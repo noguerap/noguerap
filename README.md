@@ -35,7 +35,7 @@
 
 **Anthropic · Claude Academy**
 
-`Claude 101` · `AI Fluency: Framework and Foundations` · `AI Capabilities and Limitations` · `Introduction to Claude Cowork` · `Claude Code 101` · `Claude Code in Action`
+`Claude 101` · `AI Fluency: Framework and Foundations` · `AI Capabilities and Limitations` · `Introduction to Claude Cowork` · `Claude Code 101` · `Claude Code in Action` · `Introduction to Agent Skills`
 
 ---
 
