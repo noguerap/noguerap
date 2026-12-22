@@ -1,6 +1,8 @@
 # Paolo Noguera <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-en.svg" alt="English" height="28"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-pt.svg" alt="Português" height="28"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-es.svg" alt="Español" height="28">
 
-### Technology & Delivery Leader — *not a developer, the one who helps developers ship*
+### Senior Project Manager · Delivery Manager · Agile Leader
+
+Rio de Janeiro, Brazil · Available worldwide
 
 **Production Engineer** with **20 years** turning complex programs into predictable results across consulting, finance, banking, retail, telecom and technology — where **strategy, people, processes, data, automation and AI** meet.
 
@@ -12,30 +14,49 @@
 - **Agile at scale** — Scrum, Kanban, OKRs, flow metrics and executive dashboards
 - **Automation & AI** — Discovery, Process Mining and RPA/AI squads, from PoC to MVP
 - **IT Operations** — Data, Cloud, ITSM and RPA teams of 45+ people
-- **Lean Six Sigma** — process redesign delivering **~R$ 20M/year** in savings
+- **Lean Six Sigma** — Black Belt-led process redesign and automation
 - **Stakeholders** — business, tech and partners across LATAM, USA, Canada, China and India
+- **Industries** — banking and core banking, retail and omnichannel, telecommunications, automotive, insurance, life sciences, financial markets and technology consulting
+
+## Selected results
+
+- **R$ 20M per year** — savings from tax-process automation, using a Lean Six Sigma Black Belt approach
+- **Under 2 months** — from kickoff to MVP on a CRM-to-POS integration, followed by a nationwide rollout
+- **200+ stakeholders** — ITSM transformation recognized as Best ITSM & ESM Project of 2023
+- **45 professionals** — led in a single operation across Data, Cloud, ITSM and RPA
+- **3 continents** — coordinated delivery across Latin America, the United States and India
 
 ## Education
 
-- **Doctorate/PhD (in progress)** — Project Management <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-us.svg" alt="US" height="14"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-mx.svg" alt="MX" height="14">
-- **Master's in BA** — Strategic People Management
-- **Master's in BA** — Business Intelligence
-- **Master's in Science** — Economics & Finance
-- **Executive Program** — Chief Digital Officer
+- **PhD candidate** — Project Management <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-us.svg" alt="US" height="14"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-mx.svg" alt="MX" height="14">
+- **MBA** — Strategic People Management
+- **MBA** — Business Intelligence
+- **MSc** — Economics & Finance
 - **Executive MBA** — Business Administration & Management
+- **Executive Program** — Chief Digital Officer
 - **B.Eng.** — Production / Industrial Engineering
 
 ## Certifications
 
-`Microsoft AI-901` · `CAPM (PMI)` · `Scrum` · `Lean Six Sigma Black Belt` · `Data Virtualization Architect & Developer (Denodo)` · `Core Designer / AI Developer (Dataiku)` · `Digital Product Manager` · `Data Engineer` · `Data Manager` · `GDPR / LGPD`
+`CAPM (PMI)` · `Scrum` · `Lean Six Sigma Black Belt` · `Digital Product Manager` · `Microsoft AI-901` · `Data Virtualization Architect & Developer (Denodo)` · `Core Designer / AI Developer (Dataiku)` · `Data Engineer` · `Data Manager` · `GDPR / LGPD`
 
-**OpenAI Partner Network**
+<details>
+<summary><b>OpenAI Partner Network</b> — 15 certifications</summary>
+
+<br>
 
 `AI Foundations` · `Applied AI Foundations` · `OpenAI Foundational Knowledge` · `Agents and Workflows` · `Build With AI - OpenAI API Pathway Completion` · `OpenAI Consultative Solutions Practitioner` · `ChatGPT Solutions Practitioner` · `ChatGPT Deployment Practitioner` · `OpenAI Technical Practitioner` · `Codex Solutions Practitioner` · `Codex Deployment Practitioner` · `API Deployment Practitioner` · `OpenAI Cyber Solutions Practitioner` · `OpenAI Cyber Deployment Practitioner` · `OpenAI Cyber Architect Practitioner`
 
-**Anthropic · Claude Academy**
+</details>
+
+<details>
+<summary><b>Anthropic · Claude Academy</b> — 7 courses</summary>
+
+<br>
 
 `Claude 101` · `AI Fluency: Framework and Foundations` · `AI Capabilities and Limitations` · `Introduction to Claude Cowork` · `Claude Code 101` · `Claude Code in Action` · `Introduction to Agent Skills`
+
+</details>
 
 ---
 
@@ -45,15 +66,19 @@
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat&logo=confluence&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgOC44NzdMMi4yNDcgNS45MWw4LjQwNS0zLjQxNlYuMDIybDcuMzcgNS4zOTNMMi45NjYgOC4zMzh2OC4yMjVMMCAxNS43MDd6bTI0LTQuNDV2MTQuNjUxbC01Ljc1MyA0LjktOS4zMDMtMy4wNTd2My4wNTZsLTUuOTc4LTcuNDE2IDE1LjA1NyAxLjc5OFY1LjQxNXoiLz48L3N2Zz4%3D)
 ![Asana](https://img.shields.io/badge/Asana-F06A6A?style=flat&logo=asana&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIxLjE0NyAwSDIuODUzQTIuODYgMi44NiAwIDAwMCAyLjg1M3YxOC4yOTRBMi44NiAyLjg2IDAgMDAyLjg1MyAyNGgxOC4yOTRBMi44NiAyLjg2IDAgMDAyNCAyMS4xNDdWMi44NTNBMi44NiAyLjg2IDAgMDAyMS4xNDcgMHpNMTAuMzQgMTcuMjg3YS45NTMuOTUzIDAgMDEtLjk1My45NTNoLTRhLjk1NC45NTQgMCAwMS0uOTU0LS45NTNWNS4zOGEuOTUzLjk1MyAwIDAxLjk1NC0uOTUzaDRhLjk1NC45NTQgMCAwMS45NTMuOTUzem05LjIzMy01LjQ2N2EuOTQ0Ljk0NCAwIDAxLS45NTMuOTQ3aC00YS45NDcuOTQ3IDAgMDEtLjk1My0uOTQ3VjUuMzhhLjk1My45NTMgMCAwMS45NTMtLjk1M2g0YS45NTQuOTU0IDAgMDEuOTUzLjk1M3oiLz48L3N2Zz4%3D)
+![Monday.com](https://img.shields.io/badge/Monday.com-FF3D57?style=flat)
 ![Wrike](https://img.shields.io/badge/Wrike-08CF65?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNC42IDE1IDAgMTAuNFYxMGguMWwuMS0uMmg2LjNsLjEuMWguMnYuMWwuNy4zYy4yLjEgMi4yIDIgNC41IDQuNSAxIC45LjkuOC45IDF2LjJsLTEuNyAxLjctMiAxLjhoLS4xem0xMC0xTDExIDEwLjJsNS40LTUuNGguMWwuMi0uMS4yLS4xaC4ybC4yLS4xaDYuNGwuMS4xdi4xcS4yIDAgMCAuMVY1bC0zLjUgMy42LTQuNSA0LjUtMSAxeiIvPjwvc3ZnPg%3D%3D)
 ![MS Project](https://img.shields.io/badge/MS_Project-217346?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMHYxMS40MDhoMTEuNDA4VjB6bTEyLjU5NCAwdjExLjQwOEgyNFYwek0wIDEyLjU5NFYyNGgxMS40MDhWMTIuNTk0em0xMi41OTQgMFYyNEgyNFYxMi41OTR6Ii8%2BPC9zdmc%2B)
 ![Business Map](https://img.shields.io/badge/Business_Map-2D5BE3?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJtMTEuNSAyMy44LS4yLS4xYy0uMyAwLTIuMi0yLTIuNC0yLjQtLjMtLjYtLjItLjguNS0xLjZsLjktMSAuNS0uNGMuNC0uMy44LTEuMi42LTEuNXYtMS43bC0uNy0uNy0xLjMtMS4zYy0uNi0uNy0uNy0uOC0uNy0xLjJxMC0uNyAxLTEuNWwxLTEgLjYtLjdWNi4ybC0xLTEuMWMtMi0yLTItMi0uMy0zLjhMMTEuMyAwaDEuMmwxLjIgMS4xcTEuOCAxLjcgMS40IDIuMmwtLjIuNHEtLjEuNC0xLjIgMS41bC0xLjIgMS4xdjIuNWwuNC41YzEuMiAxLjEgMi4yIDIuMiAyLjIgMi41LjEuNCAwIC44LTEuNCAybC0xLjIgMS4zdjIuNWwxLjIgMS4zYzEuOCAxLjggMS44IDEuOSAwIDMuOC0xLjMgMS4yLTEuNCAxLjMtMS43IDEuM3EtLjUgMC0uNS0uMm0tNC42LTQuNC0uNy0uNS0uOC0xcS0xLjEtLjgtMS0xLjVjMC0uNCAwLS41IDEuNS0yLjJsMS0xdi0yLjVsLS41LS41LTEtMUM0IDcuNiA0IDcuMSA1LjcgNS42YzEuOS0xLjggMi0xLjggMy45LjFDMTEgNy41IDExIDcuNiA5IDkuOGwtMSAxdjFjMCAxLjQgMCAxLjQgMS41IDNxMS40IDEuMyAxLjEgMS40bC0uMS42Yy0uMS41LTIuMSAyLjUtMi42IDIuNmwtLjUuMnEtLjIgMC0uNi0uMm04LjcgMC0uNi0uNi0uOC0uOHEtMS0xLTEuMS0xLjYtLjEtLjMgMS43LTIuMmMxLjUtMS40IDEuNi0xLjYgMS42LTIuMyAwLS41IDAtLjUtMS0xLjdMMTQgOWMtLjIgMC0xLTEtMS0xLjQgMC0uNSAxLTEuNyAxLjYtMmwuMy0uNGMuMi0uNiAxLjQtMSAyLS43bDYuOSA3IC4xLjRjMCAuNSAwIC42LS43IDEuMkwxOSAxNy41bC0xLjUgMS4zLS4xLjMtMSAuNXEtLjMgMC0uOC0uMk0yLjYgMTVxLS40LS4xLTEuMi0xLS45LTEtMS4yLTFDMCAxMyAwIDEzIDAgMTJzMC0xIC4yLTFxLjMgMCAxLjQtMS4yIDEtMSAxLjMtMSAuNiAwIDIuMiAxLjVDNi43IDEyIDYuNyAxMi4xIDUgMTQgMy45IDE1IDMuNCAxNS4zIDIuNiAxNSIvPjwvc3ZnPg%3D%3D)
 ![Miro](https://img.shields.io/badge/Miro-050038?style=flat&logo=miro&logoColor=white)
 
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJtNSAyMi42LS43LS41Yy0xLS40LTEuNS0xLTIuNS0yLjZDMSAxOC4zLjQgMTYuOC4zIDE2bC0uMi0uN2MtLjItLjIgMC0zLjguMS00LjZMLjggOSAxIDhsLjQtLjcuNC0uNiAxLjgtMi4zcTIuMi0yIDQuMi0yLjUgMS4zLS41IDEuMy0uNmMwLS4yIDUuNC0uMSA1LjYgMGwxIC41YTEyIDEyIDAgMCAxIDcuNSA3LjdsLjMgMS42cS43IDIuNi4yIDMuNy0uMy41LS40IDEuM2wtLjUgMS41LS40LjljMCAuMi0xLjQgMi4xLTEuOSAyLjctMSAxLTIuNCAxLjctMi43IDEuM2wtLjgtLjUtMS0uNi0xLjMtLjYtMS0uNEg5LjZsLTEuMS42LTIuNiAxLjVjLS4yLjEtLjguMi0xIDBtOS4zLTRxMi42LTEuNCAzLjItMy45LjUtMS42IDAtMi45bC0uNy0xLjctLjItLjRjMC0uMy0xLjItMS40LTIuMS0xLjhhNSA1IDAgMCAwLTUtLjFjLTEuMy41LTIuNyAyLTMuMSAzLjJzLS4zIDQuMy4yIDVsLjUuNmMuNC44IDEuNyAxLjggMyAyLjNoMmMxLjMgMCAxLjQgMCAyLjItLjQiLz48L3N2Zz4%3D)
+![Freshworks](https://img.shields.io/badge/Freshworks-2E3A4B?style=flat)
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=flat&logo=sap&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTE2LjQxMiA0LjQxMmgtOC44MmE3LjU4OCA3LjU4OCAwIDAgMC0uMDA4IDE1LjE3Nmg4LjgyOGE3LjU4OCA3LjU4OCAwIDAgMCAwLTE1LjE3NnptLS4xOTMgMTIuNTAySDcuNzg2YTQuOTE1IDQuOTE1IDAgMCAxIDAtOS44MjhoOC40MzNhNC45MTQgNC45MTQgMCAxIDEgMCA5LjgyOHoiLz48L3N2Zz4%3D)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white)
+![Temenos Transact](https://img.shields.io/badge/Temenos_Transact-2E3A4B?style=flat)
 
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat&logo=uipath&logoColor=white)
 ![Blue Prism](https://img.shields.io/badge/Blue_Prism-0F2A4A?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTEuNSAyMi4xIDExIDIycTAgMC0uMy0uMmwtLjQtLjItMS4xLS42LTEtLjYtLjgtLjQtLjktLjRMNiAxOWwtLjYtLjRxMCAwLS4zLS4ybC0uNC0uMnEtLjMgMC0uNS0uM2wtLjctLjQtMS0uNnEtLjQgMC0xLS42bC0xLjItLjVxLS43LS4yIDEuMi0yIDEuNC0xLjUgMS43LTIgMS0xLjYgMi0uN2wuNy40cS4zIDAgMSAuNmMxIC43IDEuMS42IDEtMS44cS0uMi0zLjguNS00LjRsLjQtLjZMOS45IDRxMS0xLjIgMS40LTEuOGMuNi0xIC44LS45IDMuNCAyLjJsMSAxYy41LjguNS44LS40IDEuM2wtMS43IDEuMS0uOC41LS40LjJjMCAuMyAzLjcgNC4zIDQgNC4zcS40IDAgMS4yLS42bDEtLjYuOC0uNC42LS41IDEuNSAxLjVhMTggMTggMCAwIDEgMi41IDNjMCAuNS0uOSAxLjQtMS4zIDEuNHEtLjEgMC0uNC4ybC0uMy4ycS0uMiAwLS44LjQtMSAuOC0xLjYtLjFsLTItMi4zYy0xLjUtMS43LTEuNi0xLjgtMi4yLTEuM2wtLjYuNHEwIDAtLjMuMmwtLjQuMmMtLjIgMC0xLjUuOS0xLjUgMWwuMS4zLjUuNyAxLjcgMnExLjEgMSAxLjIgMS40LS4yLjYtLjYuOGwtLjguNC0uNy40LS4zLjItLjUuMi0uMy4ycTAgLjItLjcuMi0uNSAwLS43LS4yTTcgMTAuMXEtLjItLjUgMC0xIC4zLS4yIDAtLjV0LS4xLS41cS40LTEgLjQuNyAwIDItLjMgMS4zIi8%2BPC9zdmc%2B)
@@ -69,6 +94,8 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Denodo](https://img.shields.io/badge/Denodo-2E3A4B?style=flat)
+![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDBhMTIgMTIgMCAxIDAgMTIgMTJBMTIgMTIgMCAwIDAgMTIgMHptNi41MjcgMTUuMzRIMTIuNXYtLjkzNGg2LjAyNnptLS43MzktOC43M3MtLjQxMi41NDMtLjE5MyAxLjk5NWMuNDEgMi43MjQtMS4wMiA1LjE1LTMuNTYgNS4xNWgtMS44N3MtMS44MzUtLjA5Mi0yLjkzMyAxLjAxYy0zLjI2MyAzLjI2OS00LjA0IDQuMTE2LTQuMjc0IDQuMjMzLS4xNS4wOC0uMTg4LS4wOTMtLjE4OC0uMDkzbDkuNjQ0LTExLjg5MWMtLjIwMy0yLjE0NSAyLjM0LTIuNzE1IDMuMjc4LTEuMTNsLjg4NC0uMjQ4em0tMS41OTktLjYxNGEuNDc2LjQ3NiAwIDEgMCAuNDcuNDc0LjQ3Ni40NzYgMCAwIDAtLjQ3LS40NzR6Ii8%2BPC9zdmc%2B)
 
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNOS4yMDUgOC42NTh2LTIuMjZjMC0uMTkuMDcyLS4zMzMuMjM4LS40MjhsNC41NDMtMi42MTZjLjYxOS0uMzU3IDEuMzU2LS41MjMgMi4xMTctLjUyMyAyLjg1NCAwIDQuNjYyIDIuMjEyIDQuNjYyIDQuNTY2IDAgLjE2NyAwIC4zNTctLjAyNC41NDdsLTQuNzEtMi43NTlhLjc5Ny43OTcgMCAwMC0uODU2IDBsLTUuOTcgMy40NzN6bTEwLjYwOSA4LjhWMTIuMDZjMC0uMzMzLS4xNDMtLjU3LS40MjktLjczN2wtNS45Ny0zLjQ3MyAxLjk1LTEuMTE4YS40MzMuNDMzIDAgMDEuNDc2IDBsNC41NDMgMi42MTdjMS4zMDkuNzYgMi4xODkgMi4zNzggMi4xODkgMy45NDggMCAxLjgwOC0xLjA3IDMuNDczLTIuNzYgNC4xNjN6TTcuODAyIDEyLjcwM2wtMS45NS0xLjE0MmMtLjE2Ny0uMDk1LS4yMzktLjIzOC0uMjM5LS40MjhWNS44OTljMC0yLjU0NSAxLjk1LTQuNDcyIDQuNTkxLTQuNDcyIDEgMCAxLjkyNy4zMzMgMi43MTIuOTI4TDguMjMgNS4wNjdjLS4yODUuMTY2LS40MjguNDA0LS40MjguNzM3djYuODk4ek0xMiAxNS4xMjhsLTIuNzk1LTEuNTd2LTMuMzNMMTIgOC42NThsMi43OTUgMS41N3YzLjMzTDEyIDE1LjEyOHptMS43OTYgNy4yM2MtMSAwLTEuOTI3LS4zMzItMi43MTItLjkyN2w0LjY4Ni0yLjcxMmMuMjg1LS4xNjYuNDI4LS40MDQuNDI4LS43Mzd2LTYuODk4bDEuOTc0IDEuMTQyYy4xNjcuMDk1LjIzOC4yMzguMjM4LjQyOHY1LjIzM2MwIDIuNTQ1LTEuOTc0IDQuNDcyLTQuNjE0IDQuNDcyem0tNS42MzctNS4zMDNsLTQuNTQ0LTIuNjE3Yy0xLjMwOC0uNzYxLTIuMTg4LTIuMzc4LTIuMTg4LTMuOTQ4QTQuNDgyIDQuNDgyIDAgMDE0LjIxIDYuMzI3djUuNDIzYzAgLjMzMy4xNDMuNTcxLjQyOC43MzhsNS45NDcgMy40NDktMS45NSAxLjExOGEuNDMyLjQzMiAwIDAxLS40NzYgMHptLS4yNjIgMy45Yy0yLjY4OCAwLTQuNjYyLTIuMDIxLTQuNjYyLTQuNTE5IDAtLjE5LjAyNC0uMzguMDQ3LS41N2w0LjY4NiAyLjcxYy4yODYuMTY3LjU3MS4xNjcuODU2IDBsNS45Ny0zLjQ0OHYyLjI2YzAgLjE5LS4wNy4zMzMtLjIzNy40MjhsLTQuNTQzIDIuNjE2Yy0uNjE5LjM1Ny0xLjM1Ni41MjMtMi4xMTcuNTIzem01Ljg5OSAyLjgzYTUuOTQ3IDUuOTQ3IDAgMDA1LjgyNy00Ljc1NkMyMi4yODcgMTguMzM5IDI0IDE1Ljg0IDI0IDEzLjI5NmMwLTEuNjY1LS43MTMtMy4yODItMS45OTgtNC40NDguMTE5LS41LjE5LS45OTkuMTktMS40OTggMC0zLjQwMS0yLjc1OS01Ljk0Ny01Ljk0Ni01Ljk0Ny0uNjQyIDAtMS4yNi4wOTUtMS44OC4zMUE1Ljk2MiA1Ljk2MiAwIDAwMTAuMjA1IDBhNS45NDcgNS45NDcgMCAwMC01LjgyNyA0Ljc1N0MxLjcxMyA1LjQ0NyAwIDcuOTQ1IDAgMTAuNDljMCAxLjY2Ni43MTMgMy4yODMgMS45OTggNC40NDgtLjExOS41LS4xOSAxLS4xOSAxLjQ5OSAwIDMuNDAxIDIuNzU5IDUuOTQ2IDUuOTQ2IDUuOTQ2LjY0MiAwIDEuMjYtLjA5NSAxLjg4LS4zMDlhNS45NiA1Ljk2IDAgMDA0LjE2MiAxLjcxM3oiPjwvcGF0aD48L3N2Zz4%3D)
 ![Microsoft Copilot](https://img.shields.io/badge/Microsoft_Copilot-0F6CBD?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTYuMjk1IDUuMjlsLTAuMjQyIDAuOTg2aC0yLjMyYy0xLjcyMSAwLTMuMjIgMS4xOTctMy42MzggMi45MDJsLTIuMTAxIDguNTkzSDMuNzk4Yy0yLjQ0IDAtNC4yMjktMi4zNDItMy42MzctNC43NjFsMi4xMDYtOC42MTJjMC41NTctMi4yNzQgMi41NTYtMy44NyA0Ljg1LTMuODdoNS41NGMyLjQ0IDAgNC4yMyAyLjM0MyAzLjYzOCA0Ljc2MSI%2BPC9wYXRoPjxwYXRoIGQ9Ik0xNi4yOTUgNS4yOWwtMC4yNDIgMC45ODZoLTIuMzJjLTEuNzIxIDAtMy4yMiAxLjE5Ny0zLjYzOCAyLjkwMmwtMi4xMDEgOC41OTNIMy43OThjLTIuNDQgMC00LjIyOS0yLjM0Mi0zLjYzNy00Ljc2MWwyLjEwNi04LjYxMmMwLjU1Ny0yLjI3NCAyLjU1Ni0zLjg3IDQuODUtMy44N2g1LjU0YzIuNDQgMCA0LjIzIDIuMzQzIDMuNjM4IDQuNzYxTTcuNzUyIDE4Ljc1OGwwLjI0Mi0wLjk4NmgyLjMyMWMxLjcyIDAgMy4yMi0xLjE5NyAzLjYzNy0yLjkwM2wyLjEwMi04LjU5M2g0LjE5NmMyLjQzOSAwIDQuMjI4IDIuMzQzIDMuNjM3IDQuNzYybC0yLjEwNyA4LjYxMWMtMC41NTYgMi4yNzQtMi41NTUgMy44Ny00Ljg1IDMuODdoLTUuNTRjLTIuNDQgMC00LjIyOS0yLjM0Mi0zLjYzOC00Ljc2MSI%2BPC9wYXRoPjxwYXRoIGQ9Ik03Ljc1MiAxOC43NThsMC4yNDItMC45ODZoMi4zMjFjMS43MiAwIDMuMjItMS4xOTcgMy42MzctMi45MDNsMi4xMDItOC41OTNoNC4xOTZjMi40MzkgMCA0LjIyOCAyLjM0MyAzLjYzNyA0Ljc2MmwtMi4xMDcgOC42MTFjLTAuNTU2IDIuMjc0LTIuNTU1IDMuODctNC44NSAzLjg3aC01LjU0Yy0yLjQ0IDAtNC4yMjktMi4zNDItMy42MzgtNC43NjEiPjwvcGF0aD48L3N2Zz4%3D)
@@ -77,8 +104,8 @@
 
 ---
 
-**[Let's talk](mailto:paolonoguera@gmail.com)** — always happy to chat about delivery, agile, automation, AI… or my French Bulldogs.
+**Let's talk** — [LinkedIn](https://www.linkedin.com/in/paolonoguera) · [Email](mailto:paolonoguera@gmail.com) — always happy to chat about delivery, agile, automation, AI… or my French Bulldogs.
 
 ---
 
-<p align="center"><i>"Great teams ship. My job is to clear the road."</i></p>
+<p align="center"><i>Not a developer — the one who helps developers ship.<br>"Great teams ship. My job is to clear the road."</i></p>
