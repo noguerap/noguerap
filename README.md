@@ -33,6 +33,10 @@
 
 `AI Foundations` · `Applied AI Foundations` · `OpenAI Foundational Knowledge` · `Agents and Workflows` · `Build With AI - OpenAI API Pathway Completion` · `OpenAI Consultative Solutions Practitioner` · `ChatGPT Solutions Practitioner` · `ChatGPT Deployment Practitioner` · `OpenAI Technical Practitioner` · `Codex Solutions Practitioner` · `Codex Deployment Practitioner` · `API Deployment Practitioner` · `OpenAI Cyber Solutions Practitioner` · `OpenAI Cyber Deployment Practitioner` · `OpenAI Cyber Architect Practitioner`
 
+**Anthropic · Claude Academy**
+
+`Claude 101` · `AI Fluency: Framework and Foundations` · `AI Capabilities and Limitations` · `Introduction to Claude Cowork` · `Claude Code 101` · `Claude Code in Action`
+
 ---
 
 ## Toolbox
