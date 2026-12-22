@@ -27,7 +27,11 @@
 
 ## Certifications
 
-`Microsoft AI-901` · `ChatGPT Consultative Solutions Practitioner` · `CAPM (PMI)` · `Scrum` · `Lean Six Sigma Black Belt` · `Data Virtualization Architect & Developer (Denodo)` · `Core Designer / AI Developer (Dataiku)` · `Digital Product Manager` · `Data Engineer` · `Data Manager` · `GDPR / LGPD`
+`Microsoft AI-901` · `CAPM (PMI)` · `Scrum` · `Lean Six Sigma Black Belt` · `Data Virtualization Architect & Developer (Denodo)` · `Core Designer / AI Developer (Dataiku)` · `Digital Product Manager` · `Data Engineer` · `Data Manager` · `GDPR / LGPD`
+
+**OpenAI Partner Network**
+
+`AI Foundations` · `Applied AI Foundations` · `OpenAI Foundational Knowledge` · `Agents and Workflows` · `Build With AI - OpenAI API Pathway Completion` · `OpenAI Consultative Solutions Practitioner` · `ChatGPT Solutions Practitioner` · `ChatGPT Deployment Practitioner` · `OpenAI Technical Practitioner` · `Codex Solutions Practitioner` · `Codex Deployment Practitioner` · `API Deployment Practitioner` · `OpenAI Cyber Solutions Practitioner` · `OpenAI Cyber Deployment Practitioner` · `OpenAI Cyber Architect Practitioner`
 
 ---
 
