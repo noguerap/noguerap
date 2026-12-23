@@ -1,6 +1,6 @@
-# Paolo Noguera <a href="https://github.com/noguerap/noguerap/blob/main/README.md"><img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-en.svg" alt="English" height="28"></a> <a href="https://github.com/noguerap/noguerap/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-pt.svg" alt="Português" height="28"></a> <a href="https://github.com/noguerap/noguerap/blob/main/README.es.md"><img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-es.svg" alt="Español" height="28"></a>
+# Paolo Hargreaves Noguera <a href="https://github.com/noguerap/noguerap/blob/main/README.md"><img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-en.svg" alt="English" height="28"></a> <a href="https://github.com/noguerap/noguerap/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-pt.svg" alt="Português" height="28"></a> <a href="https://github.com/noguerap/noguerap/blob/main/README.es.md"><img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-es.svg" alt="Español" height="28"></a>
 
-### Senior Project Manager · Delivery Manager · Líder Ágil
+### Gerente Senior de Proyectos · Delivery Manager · Scrum Master Senior
 
 Río de Janeiro, Brasil · Disponible en cualquier lugar
 
@@ -29,16 +29,16 @@ Río de Janeiro, Brasil · Disponible en cualquier lugar
 ## Formación
 
 - **Doctorando** — Gestión de Proyectos <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-us.svg" alt="US" height="14"> <img src="https://raw.githubusercontent.com/noguerap/noguerap/main/assets/flag-mx.svg" alt="MX" height="14">
-- **MBA** — Gestión Estratégica de Personas
+- **MBA** — Gestión Estratégica de Personas, Liderazgo y Coaching
 - **MBA** — Business Intelligence
-- **Máster** — Economía y Finanzas
-- **MBA Executive** — Administración y Dirección de Empresas
+- **Máster** — Economía y Gestión Empresarial
+- **MBA Ejecutivo** — Gestión Empresarial
 - **Programa Ejecutivo** — Chief Digital Officer
 - **Ingeniería** — Producción / Industrial
 
 ## Certificaciones
 
-`CAPM (PMI)` · `Scrum` · `Lean Six Sigma Black Belt` · `Digital Product Manager` · `Microsoft AI-901` · `Data Virtualization Architect & Developer (Denodo)` · `Core Designer / AI Developer (Dataiku)` · `Data Engineer` · `Data Manager` · `GDPR / LGPD`
+`CAPM (PMI)` · `Scrum` · `Lean Six Sigma Black Belt` · `Digital Product Manager` · `Microsoft AI-901` · `Data Virtualization Architect, Champion & Developer (Denodo)` · `Core Designer (Dataiku)` · `Data Engineer` · `Data Manager` · `IIBA Full Business Analysis` · `Informatica Cloud` · `Extensión PUCRS (6 cursos)`
 
 <details>
 <summary><b>OpenAI Partner Network</b> — 15 certificaciones</summary>
