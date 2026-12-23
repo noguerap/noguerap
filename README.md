@@ -15,7 +15,7 @@ Rio de Janeiro, Brazil · Available worldwide
 - **Automation & AI** — Discovery, Process Mining and RPA/AI squads, from PoC to MVP
 - **IT Operations** — Data, Cloud, ITSM and RPA teams of 45+ people
 - **Lean Six Sigma** — Black Belt-led process redesign and automation
-- **Stakeholders** — business, tech and partners across LATAM, USA, Canada, China and India
+- **Stakeholders** — business, tech and partners across LATAM, USA and India
 - **Industries** — banking and core banking, retail and omnichannel, telecommunications, automotive, insurance, life sciences, financial markets and technology consulting
 
 ## Selected results

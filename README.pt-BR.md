@@ -15,7 +15,7 @@ Rio de Janeiro, Brasil · Disponível para atuar em qualquer lugar
 - **Automação e IA** — squads de Discovery, Process Mining e RPA/IA, da PoC ao MVP
 - **Operações de TI** — times de Dados, Cloud, ITSM e RPA com mais de 45 pessoas
 - **Lean Six Sigma** — redesenho e automação de processos liderados por Black Belt
-- **Stakeholders** — áreas de negócio, tecnologia e parceiros na América Latina, EUA, Canadá, China e Índia
+- **Stakeholders** — áreas de negócio, tecnologia e parceiros na América Latina, EUA e Índia
 - **Setores** — bancos e core banking, varejo e omnichannel, telecomunicações, automotivo, seguros, ciências da vida, mercados financeiros e consultoria de tecnologia
 
 ## Resultados selecionados
