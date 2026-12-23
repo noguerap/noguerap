@@ -16,7 +16,7 @@ Rio de Janeiro, Brasil · Disponível para atuar em qualquer lugar
 - **Operações de TI** — times de Dados, Cloud, ITSM e RPA com mais de 45 pessoas
 - **Lean Six Sigma** — redesenho e automação de processos liderados por Black Belt
 - **Stakeholders** — áreas de negócio, tecnologia e parceiros na América Latina, EUA e Índia
-- **Setores** — bancos e core banking, varejo e omnichannel, telecomunicações, automotivo, seguros, ciências da vida, mercados financeiros e consultoria de tecnologia
+- **Setores** — bancos e core banking, varejo e omnichannel, telecomunicações, automotivo, ciências da vida e consultoria de tecnologia
 
 ## Resultados selecionados
 

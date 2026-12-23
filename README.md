@@ -16,7 +16,7 @@ Rio de Janeiro, Brazil · Available worldwide
 - **IT Operations** — Data, Cloud, ITSM and RPA teams of 45+ people
 - **Lean Six Sigma** — Black Belt-led process redesign and automation
 - **Stakeholders** — business, tech and partners across LATAM, USA and India
-- **Industries** — banking and core banking, retail and omnichannel, telecommunications, automotive, insurance, life sciences, financial markets and technology consulting
+- **Industries** — banking and core banking, retail and omnichannel, telecommunications, automotive, life sciences and technology consulting
 
 ## Selected results
 

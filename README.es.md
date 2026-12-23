@@ -16,7 +16,7 @@ Río de Janeiro, Brasil · Disponible en cualquier lugar
 - **Operaciones de TI** — equipos de Datos, Cloud, ITSM y RPA de más de 45 personas
 - **Lean Six Sigma** — rediseño y automatización de procesos liderados por Black Belt
 - **Stakeholders** — áreas de negocio, tecnología y socios en LATAM, EE. UU. e India
-- **Sectores** — banca y core banking, retail y omnicanal, telecomunicaciones, automotriz, seguros, ciencias de la vida, mercados financieros y consultoría tecnológica
+- **Sectores** — banca y core banking, retail y omnicanal, telecomunicaciones, automotriz, ciencias de la vida y consultoría tecnológica
 
 ## Resultados destacados
 
