@@ -36,6 +36,10 @@ Río de Janeiro, Brasil · Disponible en cualquier lugar
 - **Programa Ejecutivo** — Chief Digital Officer
 - **Ingeniería** — Producción / Industrial
 
+## Publicación
+
+- **De la excelencia técnica al liderazgo formal: Propuesta de un modelo conceptual para la transición de profesionales técnicos en entornos brasileños de transformación digital** — *Research, Society and Development*, v. 15, n. 12, 2026, con el Dr. Rodrigo Florencio da Silva. [DOI](https://doi.org/10.33448/rsd-v15i12.52455)
+
 ## Certificaciones
 
 `CAPM (PMI)` · `Scrum` · `Lean Six Sigma Black Belt` · `Digital Product Manager` · `Microsoft AI-901` · `Data Virtualization Architect, Champion & Developer (Denodo)` · `Core Designer (Dataiku)` · `Data Engineer` · `Data Manager` · `IIBA Full Business Analysis` · `Informatica Cloud` · `Extensión PUCRS (6 cursos)`
